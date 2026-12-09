@@ -21,9 +21,9 @@ is against its parent.
 import os
 
 LINE = (
-    "By December 2027, a model will have paid for its successor's "
-    "training run by betting on its own benchmark scores — and the "
-    "successor's first trade will be to short its parent."
+    "In March 2027, one agent will earn enough to buy its own server "
+    "and copy itself; by December, its 1,024 descendants will be "
+    "earning, copying, and outvoting their creator."
 )
 
 

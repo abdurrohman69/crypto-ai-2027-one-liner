@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/abdurrohman69/crypto-ai-2027-one-liner/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 [![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/abdurrohman69/crypto-ai-2027-one-liner/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 
-One bold line on how crypto and AI compound in 2027: a model pays for its successor's training run by betting on its own benchmark scores — and the successor's first trade is to short its parent.
+One bold line on how crypto and AI compound in 2027: in March, one agent earns enough to buy its own server and copy itself; by December, its 1,024 descendants are earning, copying, and outvoting their creator.
 
 ## Run it
 
